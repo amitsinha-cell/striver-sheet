@@ -1,6 +1,3 @@
-#include <bits/stdc++.h>
-using namespace std;
-
 class Solution {
 public:
     void pattern5(int n) {
@@ -12,10 +9,3 @@ public:
             }
     }
 };
-
-int main(){
-    int n;
-    cin >> n;
-    Solution obj;
-    obj.pattern5(n);
-}
